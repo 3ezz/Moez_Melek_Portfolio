@@ -1,5 +1,36 @@
 window.PROJECTS_DATA = [
   {
+    "slug": "campus-explorer",
+    "title": "Campus Explorer",
+    "href": "projects/campus-explorer.html",
+    "description": "Ongoing Unity mobile project: interactive campus navigation, modular exploration systems and technical authoring tools.",
+    "thumbnail": "assets/media/campus-explorer/concept-cover.svg",
+    "thumbLabel": "UNITY",
+    "status": "In Development",
+    "category": "systems",
+    "pills": [
+      "Unity",
+      "C#",
+      "Mobile"
+    ],
+    "tags": [
+      "unity",
+      "ui"
+    ],
+    "showFeaturedRow": true,
+    "featuredOrder": 0,
+    "showHomeUnity": true,
+    "homeUnityOrder": 0,
+    "showProjectsPage": true,
+    "projectsOrder": -1,
+    "showCarousel": true,
+    "carouselOrder": 0,
+    "carouselLabel": "In Development",
+    "carouselTitle": "Campus Explorer",
+    "carouselText": "Interactive campus discovery, mobile gestures and modular Unity systems.",
+    "carouselImage": "assets/media/campus-explorer/concept-cover.svg"
+  },
+  {
     slug: "coffre-fort",
     title: "Coffre Fort — UX/UI Case Study",
     href: "projects/coffre-fort.html",
